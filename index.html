@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aqsa Azhar | Aspiring Software Developer</title>
+  <meta name="description" content="Portfolio of Aqsa Azhar, an aspiring software developer. Skills in Java, Python, JavaScript, C, C++ and web development, with academic projects.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Lets keyboard users jump past the menu -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ========== NAVIGATION BAR ========== -->
+  <header class="header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">Aqsa Azhar</a>
+
+      <ul class="nav-menu" id="nav-menu">
+        <li><a class="nav-link active" href="#home">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#skills">Skills</a></li>
+        <li><a class="nav-link" href="#projects">Projects</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav-buttons">
+        <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to dark mode">Dark</button>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main">
+
+    <!-- ========== HERO ========== -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-title">Aspiring Software Developer</p>
+          <h1>Aqsa Azhar</h1>
+          <p class="hero-text">
+            Hello, I'm Aqsa Azhar, an aspiring software developer passionate about programming,
+            problem-solving and building practical applications. I enjoy exploring technologies,
+            strengthening my programming fundamentals and turning ideas into functional projects.
+          </p>
+          <div class="button-group">
+            <a class="button button-primary" href="#projects">View My Projects</a>
+            <a class="button button-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+
+        <!-- Decorative code window (hidden from screen readers) -->
+        <div class="code-card" aria-hidden="true">
+          <div class="code-bar">Developer.java</div>
+<pre><code><span class="key">class</span> Developer {
+    String name = <span class="text">"Aqsa Azhar"</span>;
+
+    String[] focus = {
+        <span class="text">"Programming"</span>,
+        <span class="text">"Problem-solving"</span>,
+        <span class="text">"Practical projects"</span>
+    };
+
+    <span class="key">boolean</span> stillLearning = <span class="key">true</span>;
+}</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== ABOUT ========== -->
+    <section class="section" id="about">
+      <div class="container two-columns">
+        <h2>About Me</h2>
+        <div class="about-text">
+          <p>
+            I am interested in software development and enjoy understanding how a problem can be
+            broken into clear steps and solved with code. My programming knowledge includes Java,
+            Python, JavaScript, C and C++.
+          </p>
+          <p>
+            I have built practical academic projects, including a library management system, a
+            vending machine simulation and a restaurant billing application.
+          </p>
+          <p>
+            I like learning new technologies and I am working to improve my problem-solving skills.
+            I am eager to keep learning and grow as a developer.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== SKILLS ========== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+
+          <article class="card">
+            <h3><span class="icon" aria-hidden="true">&lt;/&gt;</span> Programming Languages</h3>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Python</li>
+              <li>JavaScript</li>
+              <li>C</li>
+              <li>C++</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3><span class="icon" aria-hidden="true">{ }</span> Web Development</h3>
+            <ul class="tags">
+              <li>HTML</li>
+              <li>CSS</li>
+              <li>JavaScript</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3><span class="icon" aria-hidden="true">DB</span> Database</h3>
+            <ul class="tags">
+              <li>MySQL</li>
+              <li>MS Access</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <h3><span class="icon" aria-hidden="true">&gt;_</span> Tools and Platforms</h3>
+            <ul class="tags">
+              <li>Git</li>
+              <li>GitHub</li>
+              <li>WordPress</li>
+              <li>Canva</li>
+              <li>Adobe Photoshop</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== PROJECTS ========== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="projects-grid">
+
+          <!-- Project 1 -->
+          <article class="card project-card">
+            <h3>Library Management System</h3>
+            <p>A Java-based Library Management System designed to simplify library operations and reduce manual record-keeping.</p>
+            <ul class="features">
+              <li>Search for books</li>
+              <li>Issue books</li>
+              <li>Return books</li>
+              <li>View available books</li>
+            </ul>
+            <ul class="tags">
+              <li>Java</li>
+              <li>Object-Oriented Programming</li>
+              <li>Arrays</li>
+              <li>Methods</li>
+            </ul>
+            <!-- CHECK THIS LINK: GitHub repository names cannot contain spaces (%20) -->
+            <a class="button button-outline card-button" href="https://github.com/aqsabuilds/Library%20ManagementSystem.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Library Management System (opens in a new tab)">View on GitHub</a>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="card project-card">
+            <h3>Office Accessories Vending Machine</h3>
+            <p>A Java-based project that simulates an office accessories vending machine.</p>
+            <ul class="tags">
+              <li>Java</li>
+            </ul>
+            <a class="button button-outline card-button" href="https://github.com/aqsabuilds/OfficeAccessoriesVendingMachine.git" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository for Office Accessories Vending Machine (opens in a new tab)">View on GitHub</a>
+          </article>
+
+          <!-- Project 3 (no GitHub link) -->
+          <article class="card project-card">
+            <h3>Restaurant Billing System</h3>
+            <p>A desktop-based restaurant billing application developed using VB.NET and Microsoft Access. It helps manage menu items, customer orders and bill generation.</p>
+            <ul class="tags">
+              <li>VB.NET</li>
+              <li>Windows Forms</li>
+              <li>Microsoft Access</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========== CONTACT ========== -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Have an opportunity or want to talk about my projects? Find me here.</p>
+        <ul class="contact-links">
+          <li>
+            <a href="https://github.com/aqsabuilds" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in a new tab)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
+              <span>GitHub</span>
+            </a>
+          </li>
+
+          <!-- TO SHOW LINKEDIN: put your profile link in href, then delete the word "hidden" -->
+          <li hidden>
+            <a href="" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in a new tab)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/></svg>
+              <span>LinkedIn</span>
+            </a>
+          </li>
+
+          <!-- TO SHOW EMAIL: write mailto: followed by your address in href, then delete "hidden" -->
+          <li hidden>
+            <a href="" aria-label="Send me an email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3zM3 6l9 7 9-7"/></svg>
+              <span>Email</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year">2026</span> Aqsa Azhar</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
